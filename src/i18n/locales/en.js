@@ -250,6 +250,7 @@ const en = {
     signIn: "Sign in",
     signingIn: "Signing in…",
     signInFailed: "Unable to sign in.",
+    oauthAccountExists: "An account already exists for this email. Sign in with your password instead.",
     register: "Register",
     createYour: "Create your",
     account: "account",

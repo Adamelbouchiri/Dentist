@@ -250,6 +250,7 @@ const ar = {
     signIn: "تسجيل الدخول",
     signingIn: "جارٍ تسجيل الدخول…",
     signInFailed: "تعذّر تسجيل الدخول.",
+    oauthAccountExists: "يوجد حساب مسجّل بهذا البريد الإلكتروني. سجّل الدخول بكلمة المرور.",
     register: "إنشاء حساب",
     createYour: "أنشئوا",
     account: "حسابكم",

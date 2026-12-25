@@ -250,6 +250,7 @@ const fr = {
     signIn: "Se connecter",
     signingIn: "Connexion…",
     signInFailed: "Connexion impossible.",
+    oauthAccountExists: "Un compte existe déjà pour cet e-mail. Connectez-vous avec votre mot de passe.",
     register: "S'inscrire",
     createYour: "Créez votre",
     account: "compte",

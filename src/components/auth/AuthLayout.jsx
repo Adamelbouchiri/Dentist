@@ -6,6 +6,7 @@ import { doctors } from "../../data/clinic";
 import { Logo } from "../ui/Misc";
 import { DoctorPhoto } from "../ui/DoctorPhoto";
 import { LanguageSwitcher } from "../ui/LanguageSwitcher";
+import { createOAuthNonce } from "../../lib/oauth";
 import { api } from "../../lib/api";
 
 const ease = [0.22, 1, 0.36, 1];
@@ -100,7 +101,7 @@ export const AuthLayout = ({ title, accent, subtitle, children, footer }) => {
 };
 
 const oauthRedirect = (provider) => {
-  window.location.href = `${api.defaults.baseURL}/auth/${provider}/redirect`;
+  window.location.href = `${api.defaults.baseURL}/auth/${provider}/redirect?nonce=${createOAuthNonce()}`;
 };
 
 export const SocialButtons = () => (
