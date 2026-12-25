@@ -14,6 +14,7 @@ const en = {
     comingSoon: "Coming soon",
     continue: "Continue",
     delete: "Delete",
+    demoSite: "Demo site",
     edit: "Edit",
     hidePassword: "Hide password",
     keep: "Keep it",

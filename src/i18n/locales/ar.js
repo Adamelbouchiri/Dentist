@@ -14,6 +14,7 @@ const ar = {
     comingSoon: "قريبًا",
     continue: "متابعة",
     delete: "حذف",
+    demoSite: "موقع تجريبي",
     edit: "تعديل",
     hidePassword: "إخفاء كلمة المرور",
     keep: "الإبقاء عليه",

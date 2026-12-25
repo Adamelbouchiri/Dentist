@@ -1,9 +1,9 @@
-﻿export const clinic = {
+export const clinic = {
   name: "Doctor Bennani",
   tagline: "Dentistry and Orthodontics",
-  phone: "(123) 456-7890",
-  phoneHref: "tel:+212767759400",
-  email: "contact@yourclinic.com",
+  phone: "+1 (202) 555-0142", // demo: 555-01xx numbers are reserved for fictional use
+  phoneHref: "tel:+12025550142",
+  email: "contact@example.com",
   address: "123 Smile Street, Suite 100, Casablanca",
   hours: "Mon – Sat · 9:00 – 18:00",
   mapsUrl:

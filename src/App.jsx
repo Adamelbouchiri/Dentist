@@ -4,6 +4,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { GuestRoute } from "./routes/GuestRoute";
 import { AuthRoute } from "./routes/AuthRoute";
 import FlashMessage from "./components/FlashMessage";
+import { DemoBadge } from "./components/ui/DemoBadge";
 import { PageLoader } from "./components/ui/Spinner";
 
 // Route-level code splitting: each page is its own chunk
@@ -36,6 +37,7 @@ function App() {
   return (
     <>
       <FlashMessage />
+      <DemoBadge />
       <Router>
         <Suspense fallback={<PageLoader />}>
           <Routes>

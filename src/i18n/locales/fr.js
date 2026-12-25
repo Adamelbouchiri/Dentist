@@ -14,6 +14,7 @@ const fr = {
     comingSoon: "Bientôt disponible",
     continue: "Continuer",
     delete: "Supprimer",
+    demoSite: "Site de démonstration",
     edit: "Modifier",
     hidePassword: "Masquer le mot de passe",
     keep: "Conserver",
